@@ -12,6 +12,9 @@ gcc-12 (12.3.0-17deepin20) unstable; urgency=medium
     in __gnu_parallel search (CVE-2026-114690)   Upstream:
     https://github.com/gcc-
     mirror/gcc/commit/c1f32b67510f6f9998deadaef5090b6663adb979
+  * fix(cve): CVE-2026-114691 (unknown) - libstdc++: Fix overflow in
+    std::vector<bool> constructors   Upstream: https://github.com/gcc-
+    mirror/gcc/commit/2fd8866591b5aea7098835f80ab7e176382175ae
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 18:44:28 +0800
 
