@@ -669,6 +669,7 @@ debian_patches += riscv64-atomic-fix
 debian_patches += CVE-2026-102010
 debian_patches += CVE-2026-115456
 debian_patches += CVE-2026-125709
+debian_patches += CVE-2026-114690
 
 # sw64 support
 ifeq ($(DEB_TARGET_ARCH), sw64)
