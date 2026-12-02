@@ -4,6 +4,10 @@ gcc-12 (12.3.0-17deepin20) unstable; urgency=medium
     not read past end of input [PR127666]   Upstream:
     https://github.com/gcc-
     mirror/gcc/commit/524847fec983eaedca147840ce46fcbb0cd38952.patch
+  * fix(cve): CVE-2026-125709 (medium) - libstdc++: Fix buffer overflows
+    in basic_filebuf::overflow (CVE-2026-125709) [PR118099]   Upstream:
+    https://gcc.gnu.org/cgit/gcc/commit/?id=2d296e9f024edbb49cad1f3ebb5a
+    e34c71ea5f7a
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 18:44:28 +0800
 
