@@ -1,3 +1,10 @@
+gcc-12 (12.3.0-17deepin22) unstable; urgency=medium
+
+  * Fix libphobos testsuite with sbuild's unshare backend.
+    https://salsa.debian.org/toolchain-team/gcc/-/commit/0328809
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Tue, 15 Dec 2026 17:18:14 +0800
+
 gcc-12 (12.3.0-17deepin21) unstable; urgency=medium
 
   * fix(cve): CVE-2026-95619 (high) - libstdc++: Ensure that aligned new
