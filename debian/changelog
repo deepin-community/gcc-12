@@ -1,8 +1,10 @@
 gcc-12 (12.3.0-17deepin23) unstable; urgency=medium
 
   * Build-depend on gnat-12 and gdc-12 in crimson and snipe.
+  * Restore the sw64 build-dependency restrictions and the libgcc
+    Protected fields.
 
- -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 24 Dec 2026 16:31:23 +0800
+ -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 24 Dec 2026 16:45:54 +0800
 
 gcc-12 (12.3.0-17deepin22) unstable; urgency=medium
 
